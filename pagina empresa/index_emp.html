@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pagos</title>
+	<link rel="stylesheet" type="text/css" href="css/estilo.css">
+	<script src="js/scrip.js" defer></script>
+</head>
+<body>
+<div class="container">
+	<h1 id="texto">Pago a Empleados</h1>
+
+	<form id="formAguinaldo">
+		<label for="nombre">Nombre:</label>
+		<input class="form-control" type="text" id="nombre" required>
+
+		<label for="sueldo">Sueldo mensual:</label>
+		<input class="form-control" type="number" id="sueldo" required>
+
+		<label for="meses">Meses trabajados:</label>
+		<input class="form-control" type="number" id="meses" required>
+		<button class="btn btn-primary" type="button" id="btnCalcular">Calcular</button>
+	</form>
+
+	<div id="resultado" style="display:none;">
+	   <h3>Pago total</h3>
+	   <p><strong>Empleado:</strong> <span id="nombree"></span></p>
+	   <p><strong>Aguinaldo:</strong> $<span id="aguinaldoo"></span></p>
+	   <p><strong>Total a pagar:</strong> $<span id="total"></span></p>
+	</div>
+</div>
+</body>
+</html>
